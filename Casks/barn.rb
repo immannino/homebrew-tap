@@ -2,8 +2,8 @@
 # github.com/immannino/homebrew-tap as Casks/barn.rb. Users then run:
 #   brew install --cask immannino/tap/barn
 cask "barn" do
-  version "0.7.0"
-  sha256 "75328879f88deb3fe05efd25240f5de237fb0a0669248c655a1ddabb76d1f487"
+  version "0.9.0"
+  sha256 "891bc1a95ef55587a9b688cb4568a9a44ac8c41ca9b13b84c295923b08c17038"
 
   url "https://github.com/immannino/barn.app/releases/download/v#{version}/barn-#{version}.zip"
   name "barn"
