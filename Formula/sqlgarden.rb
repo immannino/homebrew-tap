@@ -6,18 +6,18 @@
 class Sqlgarden < Formula
   desc "Command-line tool for sql.garden workspaces, tests, connections and settings"
   homepage "https://sql.garden"
-  version "0.10.1"
+  version "0.10.2"
   license "GPL-3.0-only"
 
   on_macos do
-    url "https://github.com/immannino/sql.garden/releases/download/v0.10.1/sqlgarden-macos-universal.zip"
-    sha256 "da8a9faa3613e34710d03f1bc2ec1ef337489f7edab61161dedb7af597dbfe7f"
+    url "https://github.com/immannino/sql.garden/releases/download/v0.10.2/sqlgarden-macos-universal.zip"
+    sha256 "0259345dd35e979b8e1cc5be701b268d76178f48f7cc40a95ba77b9db9dbe018"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/immannino/sql.garden/releases/download/v0.10.1/sqlgarden-linux-amd64.tar.gz"
-      sha256 "80583afb29814564974602662180f06c33f59dbad43547d4a429d62a309fb5ca"
+      url "https://github.com/immannino/sql.garden/releases/download/v0.10.2/sqlgarden-linux-amd64.tar.gz"
+      sha256 "3af5b18b90ccb61d159d98b75b3bd9bef8718ac67d94c63c429e90d2a9801ec7"
     end
   end
 
