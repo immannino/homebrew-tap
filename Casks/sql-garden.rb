@@ -4,8 +4,8 @@
 # Casks/sql-garden.rb. Users then run:
 #   brew install --cask immannino/tap/sql-garden
 cask "sql-garden" do
-  version "0.10.0"
-  sha256 "aa37e1849b145eb4b3ac59a9ba1df326e60712627ff45051a8d37bb8f63090ca"
+  version "0.10.1"
+  sha256 "dc48b79743ffe3cadef4c437439fdaeee934e17d3a89d6f32847fb16ed9ff892"
 
   url "https://github.com/immannino/sql.garden/releases/download/v#{version}/sql.garden-macos-universal.zip"
   name "sql.garden"
